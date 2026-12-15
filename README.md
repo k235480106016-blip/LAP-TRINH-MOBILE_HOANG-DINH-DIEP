@@ -211,19 +211,23 @@ Vì không có điện thoại Android thật, ứng dụng được chạy th�
 | 4 | 3 | 0 | x = 0 | <điền sau khi test> |
 | 5 | (trống) | (trống) | Thông báo nhập đủ dữ liệu | <điền sau khi test> |
 
-<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/5cb4ef03-2f9b-40a3-949a-0184a50b9af2" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/e950a544-b1ed-4601-a605-9866a3813edd" />
+
 x = -2
 
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d3ced1f9-351a-4d07-b26a-38a32d056641" />
+<img width="1920" height="1023" alt="image" src="https://github.com/user-attachments/assets/baa0282c-45c2-47ed-bf18-201f2558ddb2" />
+
 Vô nghiệm  
 
 
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cd659311-9ebc-4a56-b76d-c4a0bf35d9bb" />
+<img width="1920" height="1021" alt="image" src="https://github.com/user-attachments/assets/fa8c2dcb-0be3-4840-b6da-d1df4b92feeb" />
+
 Vô số nghiệm 
 
 
-<img width="1920" height="1021" alt="image" src="https://github.com/user-attachments/assets/c8a1f327-43a6-445f-b055-0a6a67b4e61b" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/ba41d999-6c30-4500-beab-77027d4de4ee" />
+
 x = 0
 
 
@@ -251,8 +255,4 @@ x = 0
 
 ---
 
-## Công nghệ sử dụng
 
-- MIT App Inventor
-- Android
-- Git / GitHub
